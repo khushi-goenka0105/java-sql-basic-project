@@ -1,1 +1,12 @@
-/bin/
+# IDE files
+.classpath
+.project
+.settings/
+.vscode/
+
+# Compiled files
+bin/
+*.class
+
+# OS junk
+.DS_Store
